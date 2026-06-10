@@ -91,11 +91,7 @@ export default function BacklogPage() {
   }
 
   return (
-    <div className="w-full min-h-screen flex flex-col">
-      <div
-        className="flex-1 flex flex-col mx-auto px-6 py-10"
-        style={{ maxWidth: 'var(--content-max-width)', width: '100%' }}
-      >
+    <div>
       
         <div className="space-y-6">
           
@@ -375,7 +371,6 @@ export default function BacklogPage() {
           </div>
         )}
       </AnimatePresence>
-      </div>
     </div>
   );
 }

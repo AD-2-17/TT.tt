@@ -81,12 +81,8 @@ export default function TasksPage() {
   };
 
   return (
-    <div className="w-full min-h-screen flex flex-col">
-      <div
-        className="flex-1 flex flex-col mx-auto px-6 py-10 relative"
-        style={{ maxWidth: 'var(--content-max-width)', width: '100%' }}
-      >
-          
+    <div className="relative">
+      
           <header className="mb-6 flex justify-between items-center border-b border-[var(--border-color)] pb-6">
             <div>
               <h1 className="text-4xl font-black tracking-tight mb-2">Tasks</h1>
@@ -212,7 +208,6 @@ export default function TasksPage() {
             +{popup.xp} XP
           </motion.div>
         ))}
-      </div>
     </div>
   );
 }

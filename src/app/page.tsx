@@ -75,18 +75,13 @@ export default function TodayPage() {
   });
 
   return (
-    <div className="w-full min-h-screen flex flex-col">
-      {/* Centered narrow column */}
-      <div
-        className="flex-1 flex flex-col mx-auto px-6 py-10"
-        style={{ maxWidth: 'var(--content-max-width)', width: '100%' }}
+    <div className="flex flex-col gap-6">
+      <motion.div
+        variants={container}
+        initial="hidden"
+        animate="show"
+        className="flex flex-col gap-6"
       >
-        <motion.div
-          variants={container}
-          initial="hidden"
-          animate="show"
-          className="flex flex-col gap-6"
-        >
           {/* ── Greeting ─────────────────────────── */}
           <motion.section variants={item} className="text-center">
             <h1
@@ -382,7 +377,6 @@ export default function TodayPage() {
             </div>
           </motion.section>
         </motion.div>
-      </div>
     </div>
   );
 }

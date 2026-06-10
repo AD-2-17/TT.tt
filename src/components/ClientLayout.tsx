@@ -203,8 +203,11 @@ export default function ClientLayout({ children }: { children: React.ReactNode }
 
       {/* ── Main Content ─────────────────────── */}
       <main
-        className="w-full min-h-screen pb-[80px] md:pb-0"
-        style={{ paddingLeft: 'var(--sidebar-width)', paddingTop: 'var(--topbar-height)' }}
+        className="min-h-screen pb-[80px] md:pb-0"
+        style={{
+          marginLeft: 'var(--sidebar-width)',
+          paddingTop: 'var(--topbar-height)',
+        }}
       >
         <AnimatePresence mode="wait">
           <motion.div
@@ -213,7 +216,16 @@ export default function ClientLayout({ children }: { children: React.ReactNode }
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.18 }}
-            className="w-full min-h-full"
+            style={{
+              maxWidth: 'var(--content-max-width)',
+              width: '100%',
+              marginLeft: 'auto',
+              marginRight: 'auto',
+              paddingLeft: '24px',
+              paddingRight: '24px',
+              paddingTop: '40px',
+              paddingBottom: '40px',
+            }}
           >
             {children}
           </motion.div>
